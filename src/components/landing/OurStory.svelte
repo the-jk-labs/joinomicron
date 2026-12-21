@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { ArrowUpRight } from "@lucide/svelte";
   import type { GetImageResult } from "astro:assets";
 
   let { image }: { image: GetImageResult } = $props();
@@ -44,6 +45,39 @@
         We are still early, and deliberately so. Omicron grows instance by instance, writer by writer, guided by a
         simple principle: the platform belongs to the people who use it.
       </p>
+      <div class="mt-8 flex items-center gap-2 border-t border-[#e8e4dc] pt-5 dark:border-white/10">
+        <img
+          src="/ose-icon-gradient.svg"
+          alt=""
+          width="80"
+          height="80"
+          class="size-14 shrink-0 sm:size-20 dark:hidden"
+        />
+        <img
+          src="/ose-icon-white.svg"
+          alt=""
+          width="80"
+          height="80"
+          class="hidden size-14 shrink-0 sm:size-20 dark:block"
+        />
+        <div>
+          <p class="text-[16px] text-balance">
+            Omicron is a member of
+            <a
+              href="https://www.opensourceeurope.org/"
+              class="font-semibold text-[#101418] underline-offset-4 hover:underline dark:text-[#f4f4ef]"
+              >Open Source Europe</a
+            >.
+          </p>
+          <a
+            href="https://opencollective.com/omicron"
+            class="mt-1 inline-flex items-center gap-1 text-[14px] font-medium text-[#5b4fc4] underline-offset-4 hover:underline sm:text-[15px] dark:text-[#ab92f0]"
+          >
+            Donate on Open Collective
+            <ArrowUpRight class="size-4 shrink-0" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
