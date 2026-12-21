@@ -6,7 +6,6 @@
       heading: "Product",
       links: [
         { label: "Features", href: "#features" },
-        { label: "Pricing", href: "#" },
         { label: "Roadmap", href: "#" },
         { label: "Self-hosting", href: "#" },
       ],
