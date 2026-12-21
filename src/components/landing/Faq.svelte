@@ -18,8 +18,7 @@
     },
     {
       question: "Is Omicron really free?",
-      answer:
-        "The software is free and open source, forever. Individual instances may accept donations or charge modest fees to cover hosting costs, but no one can charge you for the software itself.",
+      answer: "The software is free and open source, forever.",
     },
     {
       question: "Can I move my blog from another platform?",
@@ -29,7 +28,7 @@
     {
       question: "How is Omicron funded?",
       answer:
-        "Through community donations and optional paid hosted plans. There are no investors to answer to and no advertising business to feed, which keeps our incentives aligned with writers and readers.",
+        "Through community donations. There are no investors to answer to and no advertising business to feed, which keeps our incentives aligned with writers and readers.",
     },
   ];
 </script>
